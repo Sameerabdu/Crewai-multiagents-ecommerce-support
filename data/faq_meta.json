@@ -1,0 +1,180 @@
+{
+  "fingerprint": "1d9645ffe57c2c808349d2be615040a6a77386766338ce622a8949d4f4b970a6",
+  "chunks": [
+    {
+      "chunk_id": "FAQ-1",
+      "section": "General Policy",
+      "text": "General Policy: E-commerce Product FAQ\nCustomer questions and answers for the 20-product sample catalogue\nThis FAQ is based on the sample product catalogue. Prices are listed in Indian Rupees (INR), and stock quantities reflect the sample data supplied for this catalogue."
+    },
+    {
+      "chunk_id": "FAQ-2",
+      "section": "What types of products are available?",
+      "text": "What types of products are available?: The catalogue includes electronics, accessories, clothing, footwear, home and kitchen items, sports products, books, stationery, fashion, luggage, and personal care products."
+    },
+    {
+      "chunk_id": "FAQ-3",
+      "section": "How many products are listed?",
+      "text": "How many products are listed?: There are 20 products in the current sample catalogue."
+    },
+    {
+      "chunk_id": "FAQ-4",
+      "section": "Are the displayed prices in Indian Rupees?",
+      "text": "Are the displayed prices in Indian Rupees?: Yes. All product prices in the catalogue are shown in INR (₹)."
+    },
+    {
+      "chunk_id": "FAQ-5",
+      "section": "How can I identify a product?",
+      "text": "How can I identify a product?: Each product has a unique Product ID, along with its name, category, brand, price, rating, stock quantity, and stock status."
+    },
+    {
+      "chunk_id": "FAQ-6",
+      "section": "What does the product rating mean?",
+      "text": "What does the product rating mean?: The rating is the catalogue's sample customer-rating value, shown on a 5-point scale. It should be treated as sample data rather than verified live customer feedback."
+    },
+    {
+      "chunk_id": "FAQ-7",
+      "section": "Are all products in stock?",
+      "text": "Are all products in stock?: Most products are marked In Stock. Cricket Bat (Product ID 112) and Portable Bluetooth Speaker (Product ID 119) are marked Low Stock in the sample catalogue. Stock can change."
+    },
+    {
+      "chunk_id": "FAQ-8",
+      "section": "Can prices or availability change?",
+      "text": "Can prices or availability change?: Yes. Prices and stock availability may change. Confirm the latest details on the product page before placing an order."
+    },
+    {
+      "chunk_id": "FAQ-9",
+      "section": "What are the details of the Wireless Mouse?",
+      "text": "What are the details of the Wireless Mouse?: The Wireless Mouse (ID 101) is a Logitech electronics product priced at ₹799. Its sample rating is 4.4/5 and the listed stock quantity is 120."
+    },
+    {
+      "chunk_id": "FAQ-10",
+      "section": "What are the details of the Bluetooth Headphones?",
+      "text": "What are the details of the Bluetooth Headphones?: The Bluetooth Headphones (ID 102) are a boAt electronics product priced at ₹1,499. The sample rating is 4.2/5 and the listed stock quantity is 85."
+    },
+    {
+      "chunk_id": "FAQ-11",
+      "section": "What are the details of the USB-C Fast Charger?",
+      "text": "What are the details of the USB-C Fast Charger?: The USB-C Fast Charger (ID 103) is an Anker electronics product priced at ₹1,299. The sample rating is 4.6/5 and the listed stock quantity is 64."
+    },
+    {
+      "chunk_id": "FAQ-12",
+      "section": "What are the details of the Smart Watch?",
+      "text": "What are the details of the Smart Watch?: The Smart Watch (ID 104) is a Noise electronics product priced at ₹2,499. The sample rating is 4.1/5 and the listed stock quantity is 42."
+    },
+    {
+      "chunk_id": "FAQ-13",
+      "section": "What are the details of the Laptop Backpack?",
+      "text": "What are the details of the Laptop Backpack?: The Laptop Backpack (ID 105) is an American Tourister accessories product priced at ₹1,899. The sample rating is 4.3/5 and the listed stock quantity is 31."
+    },
+    {
+      "chunk_id": "FAQ-14",
+      "section": "What are the details of the Cotton T-Shirt?",
+      "text": "What are the details of the Cotton T-Shirt?: The Cotton T-Shirt (ID 106) is a Roadster clothing product priced at ₹599. The sample rating is 4.0/5 and the listed stock quantity is 150."
+    },
+    {
+      "chunk_id": "FAQ-15",
+      "section": "What are the details of the Running Shoes?",
+      "text": "What are the details of the Running Shoes?: The Running Shoes (ID 107) are a Puma footwear product priced at ₹3,299. The sample rating is 4.5/5 and the listed stock quantity is 28."
+    },
+    {
+      "chunk_id": "FAQ-16",
+      "section": "What are the details of the Stainless Steel Water Bottle?",
+      "text": "What are the details of the Stainless Steel Water Bottle?: The Stainless Steel Water Bottle (ID 108) is a Milton home and kitchen product priced at ₹499. The sample rating is 4.2/5 and the listed stock quantity is 96."
+    },
+    {
+      "chunk_id": "FAQ-17",
+      "section": "What are the details of the Ceramic Coffee Mug?",
+      "text": "What are the details of the Ceramic Coffee Mug?: The Ceramic Coffee Mug (ID 109) is a Cello home and kitchen product priced at ₹249. The sample rating is 4.0/5 and the listed stock quantity is 200."
+    },
+    {
+      "chunk_id": "FAQ-18",
+      "section": "What are the details of the LED Desk Lamp?",
+      "text": "What are the details of the LED Desk Lamp?: The LED Desk Lamp (ID 110) is a Philips home and kitchen product priced at ₹999. The sample rating is 4.4/5 and the listed stock quantity is 53."
+    },
+    {
+      "chunk_id": "FAQ-19",
+      "section": "What are the details of the Yoga Mat?",
+      "text": "What are the details of the Yoga Mat?: The Yoga Mat (ID 111) is a Boldfit sports product priced at ₹699. The sample rating is 4.3/5 and the listed stock quantity is 72."
+    },
+    {
+      "chunk_id": "FAQ-20",
+      "section": "Is the Cricket Bat readily available?",
+      "text": "Is the Cricket Bat readily available?: The Cricket Bat (ID 112) is an SG sports product priced at ₹2,199. It is marked Low Stock, with 18 units listed in the sample catalogue."
+    },
+    {
+      "chunk_id": "FAQ-21",
+      "section": "What are the details of The Alchemist?",
+      "text": "What are the details of The Alchemist?: The Alchemist (ID 113) is a HarperCollins book priced at ₹299. The sample rating is 4.6/5 and the listed stock quantity is 110."
+    },
+    {
+      "chunk_id": "FAQ-22",
+      "section": "What are the details of the Notebook Set?",
+      "text": "What are the details of the Notebook Set?: The Notebook Set (ID 114) is a Classmate stationery product priced at ₹199. The sample rating is 4.2/5 and the listed stock quantity is 300."
+    },
+    {
+      "chunk_id": "FAQ-23",
+      "section": "What are the details of the Ballpoint Pen Pack?",
+      "text": "What are the details of the Ballpoint Pen Pack?: The Ballpoint Pen Pack (ID 115) is a Cello stationery product priced at ₹120. The sample rating is 4.1/5 and the listed stock quantity is 250."
+    },
+    {
+      "chunk_id": "FAQ-24",
+      "section": "What are the details of the Sunglasses?",
+      "text": "What are the details of the Sunglasses?: The Sunglasses (ID 116) are a Fastrack fashion product priced at ₹1,199. The sample rating is 4.0/5 and the listed stock quantity is 39."
+    },
+    {
+      "chunk_id": "FAQ-25",
+      "section": "What are the details of the Travel Trolley Bag?",
+      "text": "What are the details of the Travel Trolley Bag?: The Travel Trolley Bag (ID 117) is a Skybags luggage product priced at ₹2,799. The sample rating is 4.3/5 and the listed stock quantity is 22."
+    },
+    {
+      "chunk_id": "FAQ-26",
+      "section": "What are the details of the Electric Kettle?",
+      "text": "What are the details of the Electric Kettle?: The Electric Kettle (ID 118) is a Prestige home and kitchen product priced at ₹1,399. The sample rating is 4.2/5 and the listed stock quantity is 47."
+    },
+    {
+      "chunk_id": "FAQ-27",
+      "section": "Is the Portable Bluetooth Speaker readily available?",
+      "text": "Is the Portable Bluetooth Speaker readily available?: The Portable Bluetooth Speaker (ID 119) is a JBL electronics product priced at ₹2,999. It is marked Low Stock, with 15 units listed in the sample catalogue."
+    },
+    {
+      "chunk_id": "FAQ-28",
+      "section": "What are the details of the Face Moisturizer?",
+      "text": "What are the details of the Face Moisturizer?: The Face Moisturizer (ID 120) is a Nivea personal care product priced at ₹349. The sample rating is 4.1/5 and the listed stock quantity is 88."
+    },
+    {
+      "chunk_id": "FAQ-29",
+      "section": "Which payment methods are supported?",
+      "text": "Which payment methods are supported?: The sample order records show UPI, credit card, debit card, net banking, and cash on delivery. Actual payment options should be confirmed at checkout."
+    },
+    {
+      "chunk_id": "FAQ-30",
+      "section": "How can I check my order status?",
+      "text": "How can I check my order status?: Use the Order ID from the order confirmation to identify the order and check its latest status in the order-tracking section."
+    },
+    {
+      "chunk_id": "FAQ-31",
+      "section": "What order statuses appear in the sample data?",
+      "text": "What order statuses appear in the sample data?: The sample order file includes Delivered, Shipped, Processing, and Cancelled statuses."
+    },
+    {
+      "chunk_id": "FAQ-32",
+      "section": "What is the shipping time?",
+      "text": "What is the shipping time?: A delivery estimate is not included in the product catalogue. Check the checkout page or order confirmation for the applicable delivery estimate."
+    },
+    {
+      "chunk_id": "FAQ-33",
+      "section": "What is the return or refund policy?",
+      "text": "What is the return or refund policy?: A return and refund policy was not provided with the sample catalogue. Refer to the store's official policy before placing an order."
+    },
+    {
+      "chunk_id": "FAQ-34",
+      "section": "Are shipping charges included in the listed product prices?",
+      "text": "Are shipping charges included in the listed product prices?: The catalogue does not specify shipping charges, taxes, or other checkout fees. Review the final order summary before payment."
+    },
+    {
+      "chunk_id": "FAQ-35",
+      "section": "4. Catalogue Notes",
+      "text": "4. Catalogue Notes: This is a sample e-commerce FAQ document created from the 20-product catalogue.\nProduct descriptions, specifications, warranty details, delivery timelines, and return rules were not supplied; no unsupported claims about them have been added.\nStock quantities, ratings, and prices are sample catalogue values and should be refreshed before using this FAQ on a live store.\nEnd of FAQ"
+    }
+  ]
+}

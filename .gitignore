@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Vector indexes, agent memory & runtime artifacts
+faiss_index/
+*.faiss
+*.pkl
+.crewai/
+agent_memory/
+memory/
+logs/
+*.log
+
+# Temporary Excel lock/backup files (keep your actual data/*.xlsx as needed)
+~$*.xlsx
+*.bak
+*.tmp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
